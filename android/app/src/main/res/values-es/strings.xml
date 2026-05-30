@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Daily Reflex Tap</string>
+    <string name="menu_subtitle">Toca cuando la pantalla se ponga verde</string>
+    <string name="menu_stat_best">Mejor marca</string>
+    <string name="menu_stat_ms_value">%1$dms</string>
+    <string name="menu_stat_today">Hoy</string>
+    <string name="menu_stat_goal_label">Meta &lt; %1$dms</string>
+    <string name="menu_stat_goal_done">Meta lograda</string>
+    <string name="menu_stat_goal_gap">Faltan %1$dms</string>
+    <string name="menu_stat_goal_pending">Aún no</string>
+    <string name="menu_stat_streak">Racha</string>
+    <string name="menu_top_scores">Top: %1$s</string>
+    <string name="menu_no_record">Sin récord aún</string>
+    <string name="menu_best">Mejor: %1$dms</string>
+    <string name="start">EMPEZAR</string>
+    <string name="round">Ronda %1$d</string>
+    <string name="game_wait">Espera…</string>
+    <string name="game_tap">¡TOCA!</string>
+    <string name="game_too_early">¡Muy pronto!</string>
+    <string name="game_ms">%1$dms</string>
+    <string name="best_label">Mejor: %1$dms</string>
+    <string name="play_again">Jugar otra vez</string>
+    <string name="share_score">Compartir score</string>
+    <string name="share_chooser">Compartir</string>
+    <string name="share_text">Reaccioné en %1$dms en Daily Reflex Tap — ¿me superas?</string>
+    <string name="menu">Menú</string>
+    <string name="watch_ad_quick">Ver anuncio → ronda rápida</string>
+    <string name="watch_ad_retry">Ver anuncio → reintentar</string>
+    <string name="cta_one_more">¿Una más?</string>
+    <string name="streak_days">Racha: %1$d días</string>
+    <string name="daily_challenge">Meta de hoy: menos de %1$dms</string>
+    <string name="daily_best">Mejor hoy: %1$dms</string>
+    <string name="leaderboard_title">Top scores (local)</string>
+    <string name="leaderboard_entry">%1$dms</string>
+    <string name="theme_label">Tema</string>
+    <string name="theme_classic">Clásico</string>
+    <string name="theme_neon">Neón</string>
+    <string name="theme_midnight">Medianoche</string>
+    <string name="menu_records">Récords y logros</string>
+    <string name="menu_rounds_played">Rondas jugadas: %1$d</string>
+    <string name="records_title">Récords y logros</string>
+    <string name="records_subtitle">Tu progreso, puntuaciones y trofeos</string>
+    <string name="records_back">Volver al menú</string>
+    <string name="records_best">Mejor marca</string>
+    <string name="records_streak">Racha diaria</string>
+    <string name="records_rounds_total">Rondas totales</string>
+    <string name="records_trophies">Trofeos</string>
+    <string name="leaderboard_rank">#%1$d — %2$dms</string>
+    <string name="achievements_section">Logros</string>
+    <string name="achievements_progress">%1$d / %2$d desbloqueados</string>
+    <string name="achievement_unlocked">Desbloqueado</string>
+    <string name="achievement_locked">Bloqueado</string>
+    <string name="achievement_unlock_banner">Logro desbloqueado</string>
+    <string name="achievement_unlock_more">+%1$d más en Récords</string>
+    <string name="ach_first_round_title">Primer toque</string>
+    <string name="ach_first_round_desc">Completa tu primera ronda</string>
+    <string name="ach_fast_300_title">Manos rápidas</string>
+    <string name="ach_fast_300_desc">Reacciona en 300ms o menos</string>
+    <string name="ach_fast_200_title">Reflejo fino</string>
+    <string name="ach_fast_200_desc">Reacciona en 200ms o menos</string>
+    <string name="ach_lightning_150_title">Rayo</string>
+    <string name="ach_lightning_150_desc">Reacciona en 150ms o menos</string>
+    <string name="ach_new_best_title">Nuevo récord</string>
+    <string name="ach_new_best_desc">Supera tu mejor marca</string>
+    <string name="ach_streak_3_title">Racha de 3 días</string>
+    <string name="ach_streak_3_desc">Juega 3 días seguidos</string>
+    <string name="ach_streak_7_title">Guerrero semanal</string>
+    <string name="ach_streak_7_desc">Juega 7 días seguidos</string>
+    <string name="ach_rounds_10_title">En marcha</string>
+    <string name="ach_rounds_10_desc">Juega 10 rondas en total</string>
+    <string name="ach_rounds_50_title">Dedicado</string>
+    <string name="ach_rounds_50_desc">Juega 50 rondas en total</string>
+    <string name="ach_session_5_title">Sesión ardiente</string>
+    <string name="ach_session_5_desc">5 rondas en una sesión</string>
+    <string name="ach_daily_title">Héroe del día</string>
+    <string name="ach_daily_desc">Supera la meta diaria</string>
+    <string name="ach_top5_title">Coleccionista</string>
+    <string name="ach_top5_desc">5 puntuaciones en el ranking local</string>
+
+    <string name="motivate_menu_first_record">Tu primer récord está a un toque verde — ¡empieza!</string>
+    <string name="motivate_menu_daily">Reto de hoy: menos de %1$dms y desbloqueas Héroe del día</string>
+    <string name="motivate_menu_daily_close">¡Casi! Supera %1$dms (hoy %2$dms) — una ronda enfocada</string>
+    <string name="motivate_menu_streak_risk">No pierdas tu racha de %1$d días — juega hoy</string>
+    <string name="motivate_menu_streak_goal">%1$d día(s) más para el trofeo de racha de 3</string>
+    <string name="motivate_menu_first_round">Desbloquea Primer toque — completa una ronda</string>
+    <string name="motivate_menu_rounds_left">%1$d ronda(s) para En marcha (10 en total)</string>
+    <string name="motivate_menu_rounds_50">%1$d rondas para Dedicado — mantén el ritmo</string>
+    <string name="motivate_menu_trophies">%1$d trofeos por desbloquear — míralos en Récords</string>
+    <string name="motivate_start_first">Marca tu mejor tiempo en segundos</string>
+    <string name="motivate_start_daily">Supera la meta de hoy: menos de %1$dms</string>
+    <string name="motivate_start_streak">Protege tu racha de %1$d días hoy</string>
+    <string name="motivate_start_generic">Calienta — verde = ¡ya!</string>
+    <string name="motivate_result_daily">Héroe del día: consigue menos de %1$dms</string>
+    <string name="motivate_result_daily_close">A solo %2$dms de %1$dms — ¡gana el reto!</string>
+    <string name="motivate_result_daily_done">Reto diario logrado — ¡sigue el ritmo!</string>
+    <string name="motivate_result_session_one">Una ronda más para Sesión ardiente (5 seguidas)</string>
+    <string name="motivate_result_session_two">Dos rondas más para el badge de sesión</string>
+    <string name="motivate_result_milestone">%1$d ronda(s) para un hito de sesión — sigue en flow</string>
+    <string name="motivate_result_near_best">Estuviste a %1$dms de tu récord — supéralo</string>
+    <string name="motivate_hint_rounds_total">%1$d ronda(s) totales para desbloquear En marcha</string>
+    <string name="motivate_hint_fast_300">Manos rápidas a 300ms — afina el toque</string>
+    <string name="motivate_hint_fast_200">Reflejo fino a 200ms — estás cerca</string>
+    <string name="motivate_hint_achievements">%1$d logros pendientes — cada ronda suma</string>
+
+    <string-array name="menu_motivation">
+        <item>30 segundos. Una pantalla verde. Supérate.</item>
+        <item>Los reflejos mejoran con la práctica — empieza ya.</item>
+        <item>Toques pequeños, gran progreso — una ronda.</item>
+        <item>Tu mejor tiempo quiere ser batido.</item>
+        <item>El reto diario no espera — hoy cuenta.</item>
+        <item>Rachas y trofeos se ganan jugando.</item>
+    </string-array>
+    <string-array name="phrases_too_early_encourage">
+        <item>Casi — espera el verde y golpea</item>
+        <item>La paciencia gana — la siguiente es tuya</item>
+        <item>Aguanta; el verde viene</item>
+        <item>Una espera calmada, un toque rápido</item>
+        <item>Estás pillando el ritmo — otra vez</item>
+    </string-array>
+
+    <string-array name="phrases_waiting">
+        <item>¡Aún no toques!</item>
+        <item>Espera…</item>
+        <item>Espera el verde…</item>
+        <item>Manos firmes…</item>
+        <item>Todavía no</item>
+        <item>Verde = ¡YA!</item>
+        <item>Casi… espera</item>
+        <item>La paciencia paga</item>
+        <item>Enfócate — el premio son milisegundos</item>
+        <item>Verde = tu momento</item>
+    </string-array>
+    <string-array name="phrases_too_early">
+        <item>¡Muy pronto!</item>
+        <item>¡Ups! Paciencia</item>
+        <item>El verde no estaba</item>
+        <item>Casi lo tenías…</item>
+        <item>Espera el color</item>
+        <item>Casi — aguanta</item>
+        <item>¡No! Aún no…</item>
+    </string-array>
+    <string-array name="phrases_result_normal">
+        <item>No está mal — ¿otra?</item>
+        <item>Puedes bajar ms</item>
+        <item>Una más — supérate</item>
+        <item>Mantente alerta</item>
+        <item>Más rápido la próxima</item>
+        <item>No pares ahora</item>
+        <item>El próximo toque puede ser tu mejor</item>
+        <item>Baja ese número — puedes</item>
+    </string-array>
+    <string-array name="phrases_result_good">
+        <item>¡Dedos rápidos!</item>
+        <item>¡Buen reflejo!</item>
+        <item>Calentando…</item>
+        <item>Sólido</item>
+        <item>Sigue así</item>
+    </string-array>
+    <string-array name="phrases_result_fast">
+        <item>¡Rápido!</item>
+        <item>¡Rayo!</item>
+        <item>¡Guau — veloz!</item>
+        <item>Reflejo fino</item>
+        <item>Muy bien</item>
+    </string-array>
+    <string-array name="phrases_result_lightning">
+        <item>¡Velocidad loca!</item>
+        <item>¡Superhumano!</item>
+        <item>¡Reflejo elite!</item>
+        <item>¡Increíble!</item>
+    </string-array>
+    <string-array name="phrases_new_best">
+        <item>¡NUEVO RÉCORD! %1$dms</item>
+        <item>¡RÉCORD! %1$dms</item>
+        <item>¡Te superaste!</item>
+        <item>Marca personal — comparte</item>
+        <item>Leyenda — %1$dms</item>
+        <item>¡Captura pantalla!</item>
+    </string-array>
+    <string-array name="phrases_milestone_5">
+        <item>5 rondas — en racha</item>
+        <item>5 seguidas — bien</item>
+    </string-array>
+    <string-array name="phrases_milestone_10">
+        <item>10 rondas — imparable</item>
+        <item>10 — respeto</item>
+    </string-array>
+    <string-array name="phrases_milestone_25">
+        <item>¡25 rondas! Maratón</item>
+        <item>25 — ¡guau!</item>
+    </string-array>
+    <string-array name="phrases_cta">
+        <item>¿Un golpe más?</item>
+        <item>¿Bajas de %1$dms?</item>
+        <item>No pares</item>
+        <item>¿Vences %1$dms?</item>
+        <item>%1$dms se pueden — otra vez</item>
+        <item>Una ronda más a la gloria</item>
+        <item>Tu reflejo se calienta — sigue</item>
+    </string-array>
+</resources>

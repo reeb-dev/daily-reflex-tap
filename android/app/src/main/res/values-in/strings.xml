@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="menu_subtitle">Ketuk saat layar hijau</string>
+    <string name="menu_no_record">Belum ada rekor</string>
+    <string name="menu_best">Terbaik: %1$dms</string>
+    <string name="start">MULAI</string>
+    <string name="round">Ronde %1$d</string>
+    <string name="game_wait">Tunggu…</string>
+    <string name="game_tap">KETUK!</string>
+    <string name="game_too_early">Terlalu cepat!</string>
+    <string name="best_label">Terbaik: %1$dms</string>
+    <string name="play_again">Main lagi</string>
+    <string name="share_score">Bagikan</string>
+    <string name="share_chooser">Bagikan</string>
+    <string name="share_text">Reaksi saya %1$dms di Daily Reflex Tap — bisa kalahkan?</string>
+    <string name="menu">Menu</string>
+    <string name="watch_ad_quick">Iklan → ronde cepat</string>
+    <string name="watch_ad_retry">Iklan → coba lagi</string>
+    <string name="cta_one_more">Sekali lagi?</string>
+
+    <string-array name="phrases_waiting">
+        <item>Jangan ketuk dulu…</item>
+        <item>Tahan…</item>
+        <item>Tunggu hijau…</item>
+        <item>Tangan stabil…</item>
+        <item>Belum</item>
+        <item>Hijau = GO!</item>
+        <item>Hampir… tunggu</item>
+        <item>Kesabaran berbuah</item>
+    </string-array>
+    <string-array name="phrases_too_early">
+        <item>Terlalu cepat!</item>
+        <item>Sabar!</item>
+        <item>Hijau belum siap</item>
+        <item>Hampir dapat…</item>
+        <item>Tunggu warnanya</item>
+        <item>Hampir — tahan</item>
+        <item>Belum!</item>
+    </string-array>
+    <string-array name="phrases_result_normal">
+        <item>Lumayan — lagi?</item>
+        <item>Bisa turunkan ms</item>
+        <item>Sekali lagi — kalahkan diri</item>
+        <item>Tetap fokus</item>
+        <item>Lebih cepat berikutnya</item>
+        <item>Jangan berhenti</item>
+    </string-array>
+    <string-array name="phrases_result_good">
+        <item>Jari cepat!</item>
+        <item>Refleks bagus!</item>
+        <item>Memanas…</item>
+        <item>Solid</item>
+        <item>Teruskan</item>
+    </string-array>
+    <string-array name="phrases_result_fast">
+        <item>Cepat!</item>
+        <item>Kilat!</item>
+        <item>Wah — kencang!</item>
+        <item>Refleks mantap</item>
+        <item>Keren</item>
+    </string-array>
+    <string-array name="phrases_result_lightning">
+        <item>Kecepatan gila!</item>
+        <item>Super manusia!</item>
+        <item>Refleks elit!</item>
+        <item>Luar biasa!</item>
+    </string-array>
+    <string-array name="phrases_new_best">
+        <item>REKOR BARU! %1$dms</item>
+        <item>REKOR! %1$dms</item>
+        <item>Kamu mengalahkan diri!</item>
+        <item>Rekor pribadi — bagikan</item>
+        <item>Legenda — %1$dms</item>
+        <item>Screenshot!</item>
+    </string-array>
+    <string-array name="phrases_milestone_5">
+        <item>5 ronde — mantap!</item>
+        <item>5 berturut — bagus!</item>
+    </string-array>
+    <string-array name="phrases_milestone_10">
+        <item>10 ronde — tak terhentikan!</item>
+        <item>10 — hormat</item>
+    </string-array>
+    <string-array name="phrases_milestone_25">
+        <item>25 ronde! Maraton</item>
+        <item>25 — wow!</item>
+    </string-array>
+    <string-array name="phrases_cta">
+        <item>Sekali lagi?</item>
+        <item>Di bawah %1$dms?</item>
+        <item>Jangan berhenti</item>
+        <item>Kalahkan %1$dms?</item>
+    </string-array>
+</resources>

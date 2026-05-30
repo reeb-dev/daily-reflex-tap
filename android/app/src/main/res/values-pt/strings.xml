@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="menu_subtitle">Toque quando a tela ficar verde</string>
+    <string name="menu_no_record">Sem recorde ainda</string>
+    <string name="menu_best">Melhor: %1$dms</string>
+    <string name="start">COMEÇAR</string>
+    <string name="round">Rodada %1$d</string>
+    <string name="game_wait">Espere…</string>
+    <string name="game_tap">TOQUE!</string>
+    <string name="game_too_early">Cedo demais!</string>
+    <string name="best_label">Melhor: %1$dms</string>
+    <string name="play_again">Jogar de novo</string>
+    <string name="share_score">Compartilhar</string>
+    <string name="share_chooser">Compartilhar</string>
+    <string name="share_text">Reagi em %1$dms no Daily Reflex Tap — consegue me vencer?</string>
+    <string name="menu">Menu</string>
+    <string name="watch_ad_quick">Ver anúncio → rodada rápida</string>
+    <string name="watch_ad_retry">Ver anúncio → tentar de novo</string>
+    <string name="cta_one_more">Mais uma?</string>
+
+    <string-array name="phrases_waiting">
+        <item>Não toque ainda…</item>
+        <item>Segura…</item>
+        <item>Espere o verde…</item>
+        <item>Mãos firmes…</item>
+        <item>Ainda não</item>
+        <item>Verde = VAI!</item>
+        <item>Quase… espere</item>
+        <item>Paciência vale</item>
+    </string-array>
+    <string-array name="phrases_too_early">
+        <item>Cedo demais!</item>
+        <item>Calma!</item>
+        <item>Verde não estava pronto</item>
+        <item>Quase conseguiu…</item>
+        <item>Espere a cor</item>
+        <item>Quase — segura</item>
+        <item>Não! Ainda não…</item>
+    </string-array>
+    <string-array name="phrases_result_normal">
+        <item>Nada mal — de novo?</item>
+        <item>Dá para baixar ms</item>
+        <item>Mais uma — supere-se</item>
+        <item>Fique alerta</item>
+        <item>Mais rápido na próxima</item>
+        <item>Não pare agora</item>
+    </string-array>
+    <string-array name="phrases_result_good">
+        <item>Dedos rápidos!</item>
+        <item>Bom reflexo!</item>
+        <item>Aquecendo…</item>
+        <item>Sólido</item>
+        <item>Continue assim</item>
+    </string-array>
+    <string-array name="phrases_result_fast">
+        <item>Rápido!</item>
+        <item>Relâmpago!</item>
+        <item>Uau — veloz!</item>
+        <item>Reflexo fino</item>
+        <item>Muito bem</item>
+    </string-array>
+    <string-array name="phrases_result_lightning">
+        <item>Velocidade insana!</item>
+        <item>Super-humano!</item>
+        <item>Reflexo elite!</item>
+        <item>Incrível!</item>
+    </string-array>
+    <string-array name="phrases_new_best">
+        <item>NOVO RECORDE! %1$dms</item>
+        <item>RECORDE! %1$dms</item>
+        <item>Você se superou!</item>
+        <item>Marca pessoal — compartilhe</item>
+        <item>Lenda — %1$dms</item>
+        <item>Print isso!</item>
+    </string-array>
+    <string-array name="phrases_milestone_5">
+        <item>5 rodadas — fogo!</item>
+        <item>5 seguidas — bem!</item>
+    </string-array>
+    <string-array name="phrases_milestone_10">
+        <item>10 rodadas — imparável!</item>
+        <item>10 — respeito</item>
+    </string-array>
+    <string-array name="phrases_milestone_25">
+        <item>25 rodadas! Maratona</item>
+        <item>25 — uau!</item>
+    </string-array>
+    <string-array name="phrases_cta">
+        <item>Mais uma tentativa?</item>
+        <item>Abaixo de %1$dms?</item>
+        <item>Não pare</item>
+        <item>Vence %1$dms?</item>
+    </string-array>
+</resources>

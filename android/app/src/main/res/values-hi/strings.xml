@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="menu_subtitle">स्क्रीन हरी होने पर टैप करें</string>
+    <string name="menu_no_record">अभी कोई रिकॉर्ड नहीं</string>
+    <string name="menu_best">सर्वश्रेष्ठ: %1$dms</string>
+    <string name="start">शुरू</string>
+    <string name="round">राउंड %1$d</string>
+    <string name="game_wait">रुको…</string>
+    <string name="game_tap">टैप!</string>
+    <string name="game_too_early">बहुत जल्दी!</string>
+    <string name="best_label">सर्वश्रेष्ठ: %1$dms</string>
+    <string name="play_again">फिर खेलें</string>
+    <string name="share_score">शेयर</string>
+    <string name="share_chooser">शेयर</string>
+    <string name="share_text">मैंने %1$dms में प्रतिक्रिया दी Daily Reflex Tap पर — क्या आप मुझसे बेहतर कर सकते हैं?</string>
+    <string name="menu">मेनू</string>
+    <string name="watch_ad_quick">विज्ञापन → तेज राउंड</string>
+    <string name="watch_ad_retry">विज्ञापन → फिर कोशिश</string>
+    <string name="cta_one_more">एक और?</string>
+
+    <string-array name="phrases_waiting">
+        <item>अभी टैप न करें…</item>
+        <item>रुकिए…</item>
+        <item>हरी का इंतज़ार…</item>
+        <item>हाथ स्थिर…</item>
+        <item>अभी नहीं</item>
+        <item>हरा = GO!</item>
+        <item>लगभग… रुको</item>
+        <item>धैर्य फल देता है</item>
+    </string-array>
+    <string-array name="phrases_too_early">
+        <item>बहुत जल्दी!</item>
+        <item>धैर्य रखें!</item>
+        <item>हरा तैयार नहीं था</item>
+        <item>लगभग हो गया…</item>
+        <item>रंग का इंतज़ार</item>
+        <item>लगभग — रुको</item>
+        <item>नहीं! अभी नहीं…</item>
+    </string-array>
+    <string-array name="phrases_result_normal">
+        <item>बुरा नहीं — फिर?</item>
+        <item>ms कम कर सकते हैं</item>
+        <item>एक और — खुद को हराएं</item>
+        <item>सतर्क रहें</item>
+        <item>अगली बार तेज</item>
+        <item>रुकें मत</item>
+    </string-array>
+    <string-array name="phrases_result_good">
+        <item>तेज उंगलियाँ!</item>
+        <item>अच्छी प्रतिक्रिया!</item>
+        <item>गर्म हो रहा…</item>
+        <item>ठोस</item>
+        <item>जारी रखें</item>
+    </string-array>
+    <string-array name="phrases_result_fast">
+        <item>तेज!</item>
+        <item>बिजली टैप!</item>
+        <item>वाह — तेज!</item>
+        <item>रिफ्लेक्स शानदार</item>
+        <item>बढ़िया</item>
+    </string-array>
+    <string-array name="phrases_result_lightning">
+        <item>पागल गति!</item>
+        <item>अलौकिक!</item>
+        <item>एलीट रिफ्लेक्स!</item>
+        <item>अविश्वसनीय!</item>
+    </string-array>
+    <string-array name="phrases_new_best">
+        <item>नया रिकॉर्ड! %1$dms</item>
+        <item>रिकॉर्ड! %1$dms</item>
+        <item>आपने खुद को हराया!</item>
+        <item>व्यक्तिगत सर्वश्रेष्ठ — शेयर</item>
+        <item>किंवदंती — %1$dms</item>
+        <item>स्क्रीनशॉट लें!</item>
+    </string-array>
+    <string-array name="phrases_milestone_5">
+        <item>5 राउंड — जोश!</item>
+        <item>5 लगातार — अच्छा!</item>
+    </string-array>
+    <string-array name="phrases_milestone_10">
+        <item>10 राउंड — अजेय!</item>
+        <item>10 — सम्मान</item>
+    </string-array>
+    <string-array name="phrases_milestone_25">
+        <item>25 राउंड! मैराथन</item>
+        <item>25 — वाह!</item>
+    </string-array>
+    <string-array name="phrases_cta">
+        <item>एक और?</item>
+        <item>%1$dms से कम?</item>
+        <item>रुकें मत</item>
+        <item>%1$dms हराएंगे?</item>
+    </string-array>
+</resources>

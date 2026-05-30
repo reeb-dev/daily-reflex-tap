@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="menu_subtitle">Tippe, wenn der Bildschirm grün wird</string>
+    <string name="menu_no_record">Noch kein Rekord</string>
+    <string name="menu_best">Beste: %1$dms</string>
+    <string name="start">START</string>
+    <string name="round">Runde %1$d</string>
+    <string name="game_wait">Warten…</string>
+    <string name="game_tap">TIPPEN!</string>
+    <string name="game_too_early">Zu früh!</string>
+    <string name="best_label">Beste: %1$dms</string>
+    <string name="play_again">Nochmal</string>
+    <string name="share_score">Teilen</string>
+    <string name="share_chooser">Teilen</string>
+    <string name="share_text">Ich reagierte in %1$dms bei Daily Reflex Tap — schaffst du das?</string>
+    <string name="menu">Menü</string>
+    <string name="watch_ad_quick">Werbung → schnelle Runde</string>
+    <string name="watch_ad_retry">Werbung → erneut</string>
+    <string name="cta_one_more">Noch eine Runde?</string>
+
+    <string-array name="phrases_waiting">
+        <item>Noch nicht tippen…</item>
+        <item>Warte…</item>
+        <item>Warte auf Grün…</item>
+        <item>Ruhige Hand…</item>
+        <item>Noch nicht</item>
+        <item>Grün = LOS!</item>
+        <item>Fast… warte</item>
+        <item>Geduld zahlt sich aus</item>
+    </string-array>
+    <string-array name="phrases_too_early">
+        <item>Zu früh!</item>
+        <item>Ups — Geduld!</item>
+        <item>Grün war nicht bereit</item>
+        <item>Fast geschafft…</item>
+        <item>Warte auf die Farbe</item>
+        <item>Fast — halte durch</item>
+        <item>Nein! Noch nicht…</item>
+    </string-array>
+    <string-array name="phrases_result_normal">
+        <item>Nicht schlecht — nochmal?</item>
+        <item>Du kannst ms sparen</item>
+        <item>Noch eine — schlag dich selbst</item>
+        <item>Bleib wach</item>
+        <item>Nächstes Mal schneller</item>
+        <item>Hör nicht auf</item>
+    </string-array>
+    <string-array name="phrases_result_good">
+        <item>Schnelle Finger!</item>
+        <item>Guter Reflex!</item>
+        <item>Wird warm…</item>
+        <item>Solide</item>
+        <item>Weiter so</item>
+    </string-array>
+    <string-array name="phrases_result_fast">
+        <item>Schnell!</item>
+        <item>Blitz-Tipp!</item>
+        <item>Wow — flott!</item>
+        <item>Reflex top</item>
+        <item>Stark</item>
+    </string-array>
+    <string-array name="phrases_result_lightning">
+        <item>Wahnsinns-Tempo!</item>
+        <item>Übermenschlich!</item>
+        <item>Elite-Reflex!</item>
+        <item>Unreal!</item>
+    </string-array>
+    <string-array name="phrases_new_best">
+        <item>NEUER REKORD! %1$dms</item>
+        <item>REKORD! %1$dms</item>
+        <item>Du hast dich geschlagen!</item>
+        <item>Persönlich best — teilen</item>
+        <item>Legende — %1$dms</item>
+        <item>Screenshot!</item>
+    </string-array>
+    <string-array name="phrases_milestone_5">
+        <item>5 Runden — Feuer!</item>
+        <item>5 hintereinander — nice</item>
+    </string-array>
+    <string-array name="phrases_milestone_10">
+        <item>10 Runden — unstoppbar!</item>
+        <item>10 — Respekt</item>
+    </string-array>
+    <string-array name="phrases_milestone_25">
+        <item>25 Runden! Marathon</item>
+        <item>25 — wow!</item>
+    </string-array>
+    <string-array name="phrases_cta">
+        <item>Noch ein Versuch?</item>
+        <item>Unter %1$dms?</item>
+        <item>Nicht aufhören</item>
+        <item>%1$dms schlagen?</item>
+    </string-array>
+</resources>

@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="menu_subtitle">Touchez quand l\'écran devient vert</string>
+    <string name="menu_no_record">Pas encore de record</string>
+    <string name="menu_best">Meilleur : %1$dms</string>
+    <string name="start">JOUER</string>
+    <string name="round">Manche %1$d</string>
+    <string name="game_wait">Attendez…</string>
+    <string name="game_tap">TOUCHEZ !</string>
+    <string name="game_too_early">Trop tôt !</string>
+    <string name="best_label">Meilleur : %1$dms</string>
+    <string name="play_again">Rejouer</string>
+    <string name="share_score">Partager</string>
+    <string name="share_chooser">Partager</string>
+    <string name="share_text">J\'ai réagi en %1$dms sur Daily Reflex Tap — tu peux battre ça ?</string>
+    <string name="menu">Menu</string>
+    <string name="watch_ad_quick">Pub → manche rapide</string>
+    <string name="watch_ad_retry">Pub → réessayer</string>
+    <string name="cta_one_more">Encore une ?</string>
+
+    <string-array name="phrases_waiting">
+        <item>Ne touchez pas encore…</item>
+        <item>Tenez bon…</item>
+        <item>Attendez le vert…</item>
+        <item>Mains stables…</item>
+        <item>Pas encore</item>
+        <item>Vert = GO !</item>
+        <item>Presque… attendez</item>
+        <item>La patience paie</item>
+    </string-array>
+    <string-array name="phrases_too_early">
+        <item>Trop tôt !</item>
+        <item>Oups — patience !</item>
+        <item>Le vert n\'était pas prêt</item>
+        <item>Presque…</item>
+        <item>Attendez la couleur</item>
+        <item>Presque — tenez</item>
+        <item>Non ! Pas encore…</item>
+    </string-array>
+    <string-array name="phrases_result_normal">
+        <item>Pas mal — encore ?</item>
+        <item>Vous pouvez gagner des ms</item>
+        <item>Encore — battez-vous</item>
+        <item>Restez vif</item>
+        <item>Plus vite la prochaine</item>
+        <item>Ne vous arrêtez pas</item>
+    </string-array>
+    <string-array name="phrases_result_good">
+        <item>Doigts rapides !</item>
+        <item>Beau réflexe !</item>
+        <item>Ça chauffe…</item>
+        <item>Solide</item>
+        <item>Continuez</item>
+    </string-array>
+    <string-array name="phrases_result_fast">
+        <item>Rapide !</item>
+        <item>Éclair !</item>
+        <item>Woah — vite !</item>
+        <item>Réflexe au top</item>
+        <item>Bien joué</item>
+    </string-array>
+    <string-array name="phrases_result_lightning">
+        <item>Vitesse folle !</item>
+        <item>Super-humain !</item>
+        <item>Réflexe d\'élite !</item>
+        <item>Incroyable !</item>
+    </string-array>
+    <string-array name="phrases_new_best">
+        <item>NOUVEAU RECORD ! %1$dms</item>
+        <item>RECORD ! %1$dms</item>
+        <item>Vous vous êtes battu !</item>
+        <item>Record perso — partagez</item>
+        <item>Légende — %1$dms</item>
+        <item>Capturez ça !</item>
+    </string-array>
+    <string-array name="phrases_milestone_5">
+        <item>5 manches — en feu !</item>
+        <item>5 d\'affilée — bien !</item>
+    </string-array>
+    <string-array name="phrases_milestone_10">
+        <item>10 manches — imparable !</item>
+        <item>10 — respect</item>
+    </string-array>
+    <string-array name="phrases_milestone_25">
+        <item>25 manches ! Marathon</item>
+        <item>25 — wow !</item>
+    </string-array>
+    <string-array name="phrases_cta">
+        <item>Encore un coup ?</item>
+        <item>Sous %1$dms ?</item>
+        <item>Ne vous arrêtez pas</item>
+        <item>Battre %1$dms ?</item>
+    </string-array>
+</resources>

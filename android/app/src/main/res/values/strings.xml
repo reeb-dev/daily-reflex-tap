@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Daily Reflex Tap</string>
+    <string name="splash_title">Daily Reflex Tap</string>
+    <string name="splash_tagline">Tap when green</string>
+    <string name="menu_subtitle">Tap when the screen turns green</string>
+    <string name="menu_stat_best">Personal best</string>
+    <string name="menu_stat_ms_value">%1$dms</string>
+    <string name="menu_stat_today">Today</string>
+    <string name="menu_stat_goal_label">Goal &lt; %1$dms</string>
+    <string name="menu_stat_goal_done">Done today</string>
+    <string name="menu_stat_goal_gap">%1$dms to go</string>
+    <string name="menu_stat_goal_pending">Not yet</string>
+    <string name="menu_stat_streak">Streak</string>
+    <string name="menu_top_scores">Top scores: %1$s</string>
+    <string name="menu_no_record">No record yet</string>
+    <string name="menu_best">Best: %1$dms</string>
+    <string name="start">START</string>
+    <string name="round">Round %1$d</string>
+    <string name="game_wait">Wait…</string>
+    <string name="game_tap">TAP!</string>
+    <string name="game_too_early">Too early!</string>
+    <string name="game_ms">%1$dms</string>
+    <string name="best_label">Best: %1$dms</string>
+    <string name="play_again">Play again</string>
+    <string name="share_score">Share score</string>
+    <string name="share_chooser">Share score</string>
+    <string name="share_text">I reacted in %1$dms on Daily Reflex Tap — can you beat me?</string>
+    <string name="menu">Menu</string>
+    <string name="watch_ad_quick">Watch ad → quick next round</string>
+    <string name="watch_ad_retry">Watch ad → retry now</string>
+    <string name="cta_one_more">One more round?</string>
+    <string name="share_image">Share image</string>
+    <string name="streak_days">Streak: %1$d days</string>
+    <string name="daily_challenge">Today\'s target: under %1$dms</string>
+    <string name="daily_best">Today best: %1$dms</string>
+    <string name="leaderboard_title">Top scores (local)</string>
+    <string name="leaderboard_entry">%1$dms</string>
+    <string name="theme_label">Theme</string>
+    <string name="theme_classic">Classic</string>
+    <string name="theme_neon">Neon</string>
+    <string name="theme_midnight">Midnight</string>
+    <string name="widget_description">Your best reflex score and streak</string>
+    <string name="widget_streak">Streak: %1$d d</string>
+    <string name="widget_daily_target">Daily: &lt; %1$dms</string>
+    <string name="menu_records">Records &amp; achievements</string>
+    <string name="menu_rounds_played">Rounds played: %1$d</string>
+    <string name="records_title">Records &amp; achievements</string>
+    <string name="records_subtitle">Your progress, scores, and unlocked trophies</string>
+    <string name="records_back">Back to menu</string>
+    <string name="records_best">Personal best</string>
+    <string name="records_streak">Daily streak</string>
+    <string name="records_rounds_total">Total rounds</string>
+    <string name="records_trophies">Trophies</string>
+    <string name="leaderboard_rank">#%1$d — %2$dms</string>
+    <string name="achievements_section">Achievements</string>
+    <string name="achievements_progress">%1$d / %2$d unlocked</string>
+    <string name="achievement_unlocked">Unlocked</string>
+    <string name="achievement_locked">Locked</string>
+    <string name="achievement_unlock_banner">Achievement unlocked</string>
+    <string name="achievement_unlock_more">+%1$d more in Records</string>
+    <string name="ach_first_round_title">First tap</string>
+    <string name="ach_first_round_desc">Complete your first round</string>
+    <string name="ach_fast_300_title">Quick hands</string>
+    <string name="ach_fast_300_desc">React in 300ms or less</string>
+    <string name="ach_fast_200_title">Sharp reflex</string>
+    <string name="ach_fast_200_desc">React in 200ms or less</string>
+    <string name="ach_lightning_150_title">Lightning</string>
+    <string name="ach_lightning_150_desc">React in 150ms or less</string>
+    <string name="ach_new_best_title">New record</string>
+    <string name="ach_new_best_desc">Beat your personal best</string>
+    <string name="ach_streak_3_title">Three-day streak</string>
+    <string name="ach_streak_3_desc">Play 3 days in a row</string>
+    <string name="ach_streak_7_title">Week warrior</string>
+    <string name="ach_streak_7_desc">Play 7 days in a row</string>
+    <string name="ach_rounds_10_title">Getting started</string>
+    <string name="ach_rounds_10_desc">Play 10 rounds total</string>
+    <string name="ach_rounds_50_title">Dedicated</string>
+    <string name="ach_rounds_50_desc">Play 50 rounds total</string>
+    <string name="ach_session_5_title">Hot session</string>
+    <string name="ach_session_5_desc">Finish 5 rounds in one session</string>
+    <string name="ach_daily_title">Daily hero</string>
+    <string name="ach_daily_desc">Beat today\'s challenge target</string>
+    <string name="ach_top5_title">Score collector</string>
+    <string name="ach_top5_desc">Save 5 scores on the local board</string>
+
+    <string name="motivate_menu_first_record">Your first record is one green tap away — start now!</string>
+    <string name="motivate_menu_daily">Today\'s challenge: react under %1$dms and claim Daily Hero</string>
+    <string name="motivate_menu_daily_close">So close! Beat %1$dms (today %2$dms) — one focused round</string>
+    <string name="motivate_menu_streak_risk">Don\'t lose your %1$d-day streak — play today!</string>
+    <string name="motivate_menu_streak_goal">%1$d more day(s) for the 3-day streak trophy</string>
+    <string name="motivate_menu_first_round">Unlock First Tap — complete one round</string>
+    <string name="motivate_menu_rounds_left">%1$d round(s) left for Getting Started (10 total)</string>
+    <string name="motivate_menu_rounds_50">%1$d rounds to Dedicated — keep the rhythm</string>
+    <string name="motivate_menu_trophies">%1$d trophies still locked — chase them in Records</string>
+    <string name="motivate_start_first">Set your first best time in seconds</string>
+    <string name="motivate_start_daily">Beat today\'s target: under %1$dms</string>
+    <string name="motivate_start_streak">Protect your %1$d-day streak today</string>
+    <string name="motivate_start_generic">Warm up — green means go</string>
+    <string name="motivate_result_daily">Daily Hero awaits: get under %1$dms</string>
+    <string name="motivate_result_daily_close">Only %2$dms away from %1$dms — nail the daily!</string>
+    <string name="motivate_result_daily_done">Daily crushed — keep the momentum!</string>
+    <string name="motivate_result_session_one">One more round for Hot Session (5 in a row)</string>
+    <string name="motivate_result_session_two">Two more rounds for Hot Session badge</string>
+    <string name="motivate_result_milestone">%1$d round(s) to hit a session milestone — stay in flow</string>
+    <string name="motivate_result_near_best">You were %1$dms from your record — beat it now</string>
+    <string name="motivate_hint_rounds_total">%1$d total round(s) until Getting Started unlocks</string>
+    <string name="motivate_hint_fast_300">Quick Hands unlocks at 300ms — tighten your tap</string>
+    <string name="motivate_hint_fast_200">Sharp Reflex at 200ms — you\'re close</string>
+    <string name="motivate_hint_achievements">%1$d achievements left — each round counts</string>
+
+    <string-array name="menu_motivation">
+        <item>30 seconds. One green screen. Beat yourself.</item>
+        <item>Reflex games love comebacks — yours starts now.</item>
+        <item>Small taps, big progress — play one round.</item>
+        <item>Your best time is waiting to be beaten.</item>
+        <item>Daily challenge resets never — today counts.</item>
+        <item>Streaks and trophies don\'t build themselves.</item>
+    </string-array>
+    <string-array name="phrases_too_early_encourage">
+        <item>Almost — wait for green, then strike</item>
+        <item>Patience wins — next round is yours</item>
+        <item>Hold steady; the green flash is coming</item>
+        <item>One calm wait, one fast tap</item>
+        <item>You\'re learning the rhythm — try again</item>
+    </string-array>
+
+    <string-array name="phrases_waiting">
+        <item>Don\'t tap yet…</item>
+        <item>Hold it…</item>
+        <item>Wait for green…</item>
+        <item>Steady hands…</item>
+        <item>Not yet — trust me</item>
+        <item>Green means GO</item>
+        <item>Almost… wait for it</item>
+        <item>Patience pays off</item>
+        <item>Focus up — prize is milliseconds</item>
+        <item>Green flash = your moment</item>
+    </string-array>
+    <string-array name="phrases_too_early">
+        <item>Too soon!</item>
+        <item>Ouch — patience!</item>
+        <item>Green wasn\'t ready</item>
+        <item>Almost had it…</item>
+        <item>Wait for the color</item>
+        <item>So close — hold on…</item>
+        <item>Nope! Not yet…</item>
+    </string-array>
+    <string-array name="phrases_result_normal">
+        <item>Not bad — again?</item>
+        <item>You can shave ms off that</item>
+        <item>One more — beat yourself</item>
+        <item>Stay sharp</item>
+        <item>Tap faster next time</item>
+        <item>Don\'t stop now</item>
+        <item>Next tap could be your best</item>
+        <item>Chase a lower number — you\'ve got this</item>
+    </string-array>
+    <string-array name="phrases_result_good">
+        <item>Quick fingers!</item>
+        <item>Nice reflex!</item>
+        <item>Getting warm…</item>
+        <item>That\'s solid</item>
+        <item>Keep that energy</item>
+    </string-array>
+    <string-array name="phrases_result_fast">
+        <item>Fast!</item>
+        <item>Lightning tap!</item>
+        <item>Whoa — quick!</item>
+        <item>Reflex on point</item>
+        <item>That was sharp</item>
+    </string-array>
+    <string-array name="phrases_result_lightning">
+        <item>INSANE speed!</item>
+        <item>Superhuman!</item>
+        <item>Elite reflex!</item>
+        <item>Unreal reflex!</item>
+    </string-array>
+    <string-array name="phrases_new_best">
+        <item>NEW BEST! %1$dms</item>
+        <item>RECORD! %1$dms</item>
+        <item>You beat yourself!</item>
+        <item>Personal best — share it?</item>
+        <item>Legend — %1$dms</item>
+        <item>Screenshot that!</item>
+    </string-array>
+    <string-array name="phrases_milestone_5">
+        <item>5 rounds — on fire!</item>
+        <item>5 deep — nice!</item>
+    </string-array>
+    <string-array name="phrases_milestone_10">
+        <item>10 rounds — unstoppable!</item>
+        <item>10 — respect!</item>
+    </string-array>
+    <string-array name="phrases_milestone_25">
+        <item>25 rounds! Marathon mode</item>
+        <item>25 — wow!</item>
+    </string-array>
+    <string-array name="phrases_cta">
+        <item>One more beat?</item>
+        <item>Can you go under %1$dms?</item>
+        <item>Don\'t stop now</item>
+        <item>Beat %1$dms — try?</item>
+        <item>%1$dms is beatable — go again</item>
+        <item>One more round for glory</item>
+        <item>Your reflex is warming up — continue</item>
+    </string-array>
+</resources>
